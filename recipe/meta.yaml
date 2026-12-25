@@ -1,5 +1,5 @@
 {% set name = "edgetest" %}
-{% set version = "2026.10.3" %}
+{% set version = "2026.12.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 25125b727b4d51b73961f9e3a1ec54867e53d6b6e9883080ec445e8b3f3c6272
+  sha256: 77b582551fae682704c14a36501b82657ce240a34b02267550ecad4164d5db1e
 
 build:
   noarch: python
